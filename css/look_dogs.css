@@ -1,0 +1,8 @@
+/* 왈왈 원정대의 띠와 종이. 안내 쪽은 개집 벽에 붙인 알림장이다. */
+:root { --ink: #3b2417; --ground: #ffc93c; --sheet: #fff8ea; --frame: 5px solid var(--ink); --cell: #fff; --rule: #e2cfa8; --notice: #ffe08a; }
+.bar { color: var(--ink); }
+.front .bar { justify-content: flex-end; }
+.guide .bar { color: #fff8ea; background: var(--ink); }
+.guide main { border-radius: 26px; box-shadow: 0 10px 0 #a8662f; }
+.front .foot { color: #fff8ea; background: var(--ink); }
+.guide .foot { padding-top: 40px; color: var(--ink); }

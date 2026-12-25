@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>왈왈 원정대</title>
+<meta name="description" content="집이 비자 집안 물건들이 반란을 일으켰다. 강아지들을 줄줄이 내보내고 공을 던져 거실을 되찾는 한 줄 싸움 게임입니다.">
+<meta name="theme-color" content="#ffc93c">
+<link rel="icon" href="img/dogs/icon.webp">
+<link rel="preload" href="fonts/do_hyeon.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/dogs.css">
+<link rel="stylesheet" href="css/look_dogs.css">
+<script src="js/clip.js" defer></script>
+</head>
+<body class="front">
+<header class="bar">
+  <nav aria-label="안내">
+    <a href="#get">내려받기</a>
+    <a href="install/">설치하는 법</a>
+    <a href="parents/">보호자 안내</a>
+  </nav>
+</header>
+
+<main>
+  <section class="cover">
+    <div class="hello">
+      <h1><span class="bark"><i>왈</i><i>왈</i></span> 원정대</h1>
+      <p class="lead">집이 비자마자 청소기가 일어났습니다. 선풍기도, 전자레인지도 편을 들었습니다. 이제 거실을 되찾을 수 있는 것은 강아지들뿐입니다.</p>
+      <p class="buttons"><a class="button" href="#get">안드로이드 앱 받기</a></p>
+    </div>
+    <figure class="clip">
+      <video src="video/walwal.mp4" poster="img/dogs/clip_poster.webp" width="1600" height="720" controls muted loop playsinline preload="none" aria-label="거실에서 강아지들이 줄지어 나와 로봇청소기와 싸우고, 대장 청소기의 큰 기술을 공으로 피한 뒤 되받아치는 게임 화면"></video>
+      <figcaption>
+        <p>자동으로 게임하는 화면을 그대로 녹화했습니다.</p>
+        <div class="clip-buttons" hidden><button class="clip-play" type="button">멈추기</button><button class="clip-sound" type="button">소리 켜기</button></div>
+      </figcaption>
+    </figure>
+    <ul class="parade" aria-hidden="true">
+      <li><img src="img/dogs/walk_mutt.webp" width="320" height="320" alt=""></li>
+      <li><img src="img/dogs/walk_shiba.webp" width="320" height="320" alt=""></li>
+      <li><img src="img/dogs/walk_chihuahua.webp" width="320" height="320" alt=""></li>
+      <li><img src="img/dogs/walk_dachshund.webp" width="320" height="320" alt=""></li>
+      <li><img src="img/dogs/walk_corgi.webp" width="320" height="320" alt=""></li>
+      <li><img src="img/dogs/walk_husky.webp" width="320" height="320" alt=""></li>
+    </ul>
+  </section>
+
+  <section class="how" aria-labelledby="how">
+    <h2 id="how">거실을 되찾는 법</h2>
+    <ol>
+      <li><img src="img/dogs/shot_line.webp" width="960" height="432" alt="강아지들이 로봇청소기와 맞붙은 게임 화면" loading="lazy"><div><h3>내보낸다</h3><p>뼈다귀가 쌓이면 강아지를 내보냅니다. 지금 작은 강아지를 낼지, 모아서 큰 강아지를 낼지는 대장 마음입니다.</p></div></li>
+      <li><img src="img/dogs/shot_danger.webp" width="960" height="432" alt="대장 청소기가 큰 기술을 모으고 바닥에 무늬가 차오르는 게임 화면" loading="lazy"><div><h3>뒤로 던진다</h3><p>바닥에 무늬가 차오르면 공을 뒤로 던지세요. 강아지들은 공이라면 어디든 달려갑니다. 청소기는 헛바람을 들이켭니다.</p></div></li>
+      <li><img src="img/dogs/shot_charge.webp" width="960" height="432" alt="강아지들이 피하는 데 성공해 해냈다라는 글이 뜬 게임 화면" loading="lazy"><div><h3>앞으로 던진다</h3><p>멍해진 청소기 앞으로 다시 공을 던집니다. 신난 강아지는 처음 한 번을 아주 세게 때립니다.</p></div></li>
+    </ol>
+  </section>
+
+  <section class="team" aria-labelledby="team">
+    <h2 id="team">원정대원</h2>
+    <p>이름대로 싸웁니다. 같은 방법으로 때리는 강아지는 없습니다.</p>
+    <ul>
+      <li class="town"><img src="img/dogs/dog_mutt.webp" width="320" height="320" alt="" loading="lazy"><h3>아무개</h3><p class="grade">동네견 ★</p><p>이름이 없어서 아무개입니다. 이마로 들이받고 자기가 더 어지러워합니다.</p></li>
+      <li class="town"><img src="img/dogs/dog_shiba.webp" width="320" height="320" alt="" loading="lazy"><h3>안가</h3><p class="grade">동네견 ★</p><p>안 갑니다. 앉은 채로 땅을 쳐서 물건을 막습니다.</p></li>
+      <li class="town"><img src="img/dogs/dog_chihuahua.webp" width="320" height="320" alt="" loading="lazy"><h3>부들이</h3><p class="grade">동네견 ★</p><p>화가 나서 몸이 셋으로 보입니다. 다칠수록 더 화를 냅니다.</p></li>
+      <li class="known"><img src="img/dogs/dog_dachshund.webp" width="320" height="320" alt="" loading="lazy"><h3>쭉이</h3><p class="grade">명견 ★★</p><p>몸을 쭉 늘려 앞줄 너머를 뭅니다. 엉덩이는 나중에 옵니다.</p></li>
+      <li class="known"><img src="img/dogs/dog_corgi.webp" width="320" height="320" alt="" loading="lazy"><h3>궁디</h3><p class="grade">명견 ★★</p><p>엉덩이 챔피언입니다. 뒤돌아서면 조심하세요.</p></li>
+      <li class="known"><img src="img/dogs/dog_husky.webp" width="320" height="320" alt="" loading="lazy"><h3>할말이</h3><p class="grade">명견 ★★</p><p>노래가 끝나지 않습니다. 듣는 물건이 모두 아픕니다.</p></li>
+      <li class="town"><img src="img/dogs/dog_dalmatian.webp" width="320" height="320" alt="" loading="lazy"><h3>점점점</h3><p class="grade">동네견 ★</p><p>자기 점을 떼어 던집니다. 다 던지면 주우러 갑니다.</p></li>
+      <li class="known"><img src="img/dogs/dog_sapsali.webp" width="320" height="320" alt="" loading="lazy"><h3>안보여</h3><p class="grade">명견 ★★</p><p>앞이 안 보이는 검객입니다. 두 번 헛치고 세 번째에 벱니다.</p></li>
+      <li class="hero"><img src="img/dogs/dog_greyhound.webp" width="320" height="320" alt="" loading="lazy"><h3>쌩쿨이</h3><p class="grade">영웅견 ★★★</p><p>자다가 일어나 한 번에 지나갑니다. 그리고 다시 잡니다.</p></li>
+      <li class="legend"><img src="img/dogs/dog_jindo.webp" width="320" height="320" alt="" loading="lazy"><h3>또왔개</h3><p class="grade">전설견 ★★★★</p><p>불꽃 발톱의 진돗개. 쓰러져도 또 옵니다.</p></li>
+    </ul>
+  </section>
+
+  <section class="things" aria-labelledby="things">
+    <h2 id="things">물건들의 입장</h2>
+    <ul>
+      <li><img src="img/dogs/thing_robot_vacuum.webp" width="280" height="240" alt="" loading="lazy"><h3>쿵했슴다</h3><p>「죄송합니다. 지나가겠습니다. 죄송합니다.」</p></li>
+      <li><img src="img/dogs/thing_fan.webp" width="280" height="240" alt="" loading="lazy"><h3>도리도리</h3><p>모든 제안을 거절합니다.</p></li>
+      <li><img src="img/dogs/thing_microwave.webp" width="280" height="240" alt="" loading="lazy"><h3>삼초전</h3><p>「셋. 둘. 하나.」 그다음은 말하지 않습니다.</p></li>
+      <li><img src="img/dogs/thing_blender.webp" width="280" height="240" alt="" loading="lazy"><h3>드르르륵</h3><p>뚜껑을 안 닫았습니다. 본인이 제일 놀랍니다.</p></li>
+      <li class="boss"><img src="img/dogs/thing_vacuum.webp" width="560" height="400" alt="" loading="lazy"><h3>위이잉</h3><p>거실의 대장입니다. 강아지를 싫어하는 것은 아닙니다. 털을 싫어합니다.</p></li>
+    </ul>
+  </section>
+
+  <section class="dig" aria-labelledby="dig">
+    <img src="img/dogs/shot_dig.webp" width="960" height="432" alt="강아지가 마당을 파는 게임 화면" loading="lazy">
+    <div>
+      <h2 id="dig">마당에 뭔가 묻혀 있습니다</h2>
+      <p>내 강아지가 땅을 파서 새 친구나 모자를 꺼냅니다. 누가 파느냐에 따라 다릅니다. 안가는 안 팝니다.</p>
+      <p>삽은 놀면서 얻습니다. 돈으로 살 수 없고, 무엇이 나올지의 확률은 게임 안에 그대로 적혀 있습니다.</p>
+    </div>
+  </section>
+
+  <section class="get" id="get" aria-labelledby="get-title">
+    <div class="tag">
+      <h2 id="get-title">원정대 합류하기</h2>
+      <dl>
+        <dt>버전</dt><dd>1.0.0</dd>
+        <dt>크기</dt><dd>39.2MB</dd>
+        <dt>기기</dt><dd>안드로이드 7.0 이상, 64비트(arm64)</dd>
+        <dt>SHA-256</dt><dd>a5ebbaf841570635481382e643f4846241504594b9b862624c8f8c95f54f5096</dd>
+      </dl>
+      <p class="buttons"><a class="button apk" href="https://github.com/suhojang/walwal/releases/download/v1.0.0/walwal-1.0.0.apk">안드로이드 앱 내려받기</a></p>
+      <p>첫 버전에는 짧은 훈련과 거실 여섯 판이 있습니다. 다음은 욕실입니다. 새 판이 나오면 앱이 스스로 바뀝니다.</p>
+      <p class="help"><a href="install/">설치하는 법</a>을 먼저 읽어 주세요. 어린 대장은 보호자와 함께 설치하세요. 광고, 결제, 로그인은 없습니다.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <nav class="others" aria-label="다른 게임">
+    <a href="https://suhojang.github.io/midnight-rules/"><img src="img/others/midnight-rules.webp" width="96" height="96" alt="" loading="lazy"><b>자정의 교칙</b> <span>하나 되찾을 때마다 교칙이 하나씩 늘어나는 밤의 학교</span></a>
+    <a href="https://suhojang.github.io/half-monsters/"><img src="img/others/half-monsters.webp" width="96" height="96" alt="" loading="lazy"><b>반반 괴물 쟁탈전</b> <span>냉장고 앞쪽에 오리 뒤쪽을 붙이는 90초</span></a>
+    <a href="https://suhojang.github.io/worst-park/"><img src="img/others/worst-park.webp" width="96" height="96" alt="" loading="lazy"><b>최악의 놀이공원</b> <span>함정을 숨긴 놀이기구에 친구 태우기</span></a>
+  </nav>
+  <nav class="links" aria-label="이 홈페이지">
+    <a href="install/">설치하는 법</a>
+    <a href="parents/">보호자 안내</a>
+    <a href="privacy/">개인정보 처리방침</a>
+  </nav>
+</footer>
+</body>
+</html>
